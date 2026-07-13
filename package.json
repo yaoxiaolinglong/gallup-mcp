@@ -1,0 +1,19 @@
+{
+  "name": "gallup-mcp",
+  "version": "1.0.0",
+  "description": "盖洛普优势识别器 MCP Server — 34项才干主题，68道趣味题目，发现你的天赋密码",
+  "type": "module",
+  "bin": "./dist/index.js",
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "gallup", "cliftonstrengths", "talent", "personality"],
+  "license": "MIT",
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.4" },
+  "devDependencies": { "@types/node": "^22.10.2", "tsx": "^4.0.0", "typescript": "^5.7.2" },
+  "engines": { "node": ">=18.0.0" }
+}
